@@ -1,0 +1,313 @@
+body {
+    background: #0f172a;
+    color: white;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.header-card {
+    background: linear-gradient(
+        135deg,
+        #1e293b,
+        #334155
+    );
+
+    padding: 25px;
+    border-radius: 18px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.25);
+}
+
+.header-card h2 {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.header-card p {
+    color: #94a3b8;
+    margin: 0;
+}
+
+.custom-card {
+    background: rgba(30,41,59,0.85);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(
+        255,
+        255,
+        255,
+        0.08
+    );
+
+    border-radius: 18px;
+
+    padding: 25px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,0.25);
+
+    transition: all 0.25s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-2px);
+}
+
+.custom-card h4 {
+    margin-bottom: 20px;
+    color: #f8fafc;
+}
+
+.form-control,
+.form-select {
+
+    background: #111827;
+
+    border: 1px solid #374151;
+
+    color: white;
+
+    border-radius: 12px;
+
+    padding: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+
+    border-color: #3b82f6;
+
+    box-shadow:
+        0 0 0 4px rgba(
+            59,
+            130,
+            246,
+            0.15
+        );
+}
+
+textarea {
+    resize: none;
+}
+
+.success-box {
+    background: rgba(16,185,129,0.15);
+    border: 1px solid #10b981;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+#recipientCount {
+    font-size: 24px;
+    font-weight: bold;
+    color: #10b981;
+}
+
+.variable-chip {
+
+    display: inline-block;
+
+    margin: 4px;
+
+    padding: 8px 14px;
+
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #3b82f6
+    );
+
+    color: white;
+
+    border-radius: 999px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+
+    transition: 0.2s;
+}
+
+.variable-chip:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(
+            59,
+            130,
+            246,
+            0.3
+        );
+}
+
+.btn-primary {
+
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #4f46e5
+    );
+
+    border: none;
+
+    padding: 12px 28px;
+
+    border-radius: 12px;
+
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(
+            79,
+            70,
+            229,
+            0.35
+        );
+}
+
+.modal-content {
+    border-radius: 16px;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 20px;
+}
+
+.ql-toolbar {
+    background: #1e293b;
+    border: 1px solid #334155 !important;
+}
+
+.ql-container {
+    background: #0f172a;
+    color: white;
+    border: 1px solid #334155 !important;
+    min-height: 350px;
+}
+
+.ql-editor {
+    min-height: 320px;
+    color: white;
+}
+
+.ql-editor.ql-blank::before {
+    color: #94a3b8;
+}
+
+.ql-toolbar .ql-stroke {
+    stroke: white !important;
+}
+
+.ql-toolbar .ql-fill {
+    fill: white !important;
+}
+
+.ql-picker {
+    color: white !important;
+}
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    width: 600px;
+
+    height: 600px;
+
+    background: rgba(
+        37,
+        99,
+        235,
+        0.12
+    );
+
+    border-radius: 50%;
+
+    filter: blur(120px);
+
+    top: -200px;
+
+    right: -200px;
+
+    z-index: -1;
+}
+
+/* -------------------------------
+   Campaign Dashboard & Terminal Logs
+   ------------------------------- */
+
+.status-dashboard {
+    background: rgba(15, 23, 42, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.stat-card {
+    background: rgba(30, 41, 59, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+    background: rgba(30, 41, 59, 0.6);
+    transform: scale(1.02);
+}
+
+.stat-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #94a3b8;
+    margin-bottom: 2px;
+}
+
+.stat-value {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.log-terminal {
+    background: #090d16;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 12px;
+    font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    font-size: 12px;
+    height: 160px;
+    overflow-y: auto;
+    box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.log-entry {
+    margin-bottom: 6px;
+    line-height: 1.4;
+    word-break: break-all;
+}
+
+.log-info {
+    color: #38bdf8;
+}
+
+.log-sent {
+    color: #34d399;
+}
+
+.log-failed {
+    color: #f87171;
+}
